@@ -1,0 +1,1 @@
+{"service": "checkout", "limits": {"qps": 1, "timeout_ms": 500, "qps": 100}, "fail_mode": "closed", "fail_mode": "open"}
